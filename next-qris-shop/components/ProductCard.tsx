@@ -5,7 +5,7 @@ import { formatIDR } from "@/lib/format";
 
 export default function ProductCard({ p }: { p: Product }) {
   return (
-    <div className="rounded-2xl border bg-white shadow-sm overflow-hidden">
+    <div className="rounded-2xl bg-[#0B121F] shadow-sm overflow-hidden">
       <div className="relative aspect-[4/3]">
         <Image src={p.image} alt={p.name} fill className="object-cover" />
       </div>
@@ -16,7 +16,7 @@ export default function ProductCard({ p }: { p: Product }) {
           <span className="font-bold">{formatIDR(p.price)}</span>
           <Link
             href={`/product/${p.id}`}
-            className="rounded-xl border px-3 py-2 text-sm hover:bg-gray-50"
+            className="rounded-xl bg-[#9fef00] px-3 py-2 text-[#141d2b] text-sm hover:bg-[#9fef01]"
           >
             Lihat
           </Link>

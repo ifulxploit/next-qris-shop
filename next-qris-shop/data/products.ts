@@ -29,4 +29,25 @@ export const products: Product[] = [
     description: "Mini e-commerce dengan cart sederhana.",
     image: "/images/shop.png",
   },
+  {
+    id: "template-sampel1",
+    name: "Template Landing Page",
+    price: 50000,
+    description: "Template landing page modern (Next.js + Tailwind).",
+    image: "/images/landing.png",
+  },
+  {
+    id: "template-sampel2",
+    name: "Template Portfolio",
+    price: 45000,
+    description: "Portfolio elegan untuk personal branding.",
+    image: "/images/portfolio.png",
+  },
+  {
+    id: "template-sampel3",
+    name: "Template Mini Shop",
+    price: 60000,
+    description: "Mini e-commerce dengan cart sederhana.",
+    image: "/images/shop.png",
+  },
 ];

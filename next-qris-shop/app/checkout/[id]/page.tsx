@@ -20,7 +20,7 @@ export default function CheckoutPage({ params }: { params: { id: string } }) {
   return (
     <div className="max-w-xl mx-auto">
       <h1 className="text-2xl font-bold mb-3">Checkout</h1>
-      <div className="rounded-2xl border bg-white p-4 shadow-sm">
+      <div className="rounded-2xl border bg-[#0B121F] p-4 shadow-sm">
         <div className="flex items-center justify-between">
           <div>
             <div className="font-semibold">{product.name}</div>
